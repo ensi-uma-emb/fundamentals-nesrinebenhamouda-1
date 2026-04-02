@@ -28,7 +28,7 @@ Other important concepts:
 ### 🔹 Text styles
 **This text is bold**
 
-*This text is italic*
+*This text is italic.*
 
 ---
 
