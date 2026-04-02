@@ -105,3 +105,15 @@ You can check out the GitHub Explore website [at github.com/explore](https://git
 * [GitHub's Learning Lab](https://lab.github.com/)
 * [Education community forum](https://education.github.community/)
 * [GitHub community forum](https://github.community/)
+
+## ✅ Lab 0 Completed 
+
+I have learned the **basics of Git and GitHub**:
+
+- **Repositories:** how to create, organize, and manage project files  
+- **Cloning, committing, and pushing:** tracking changes and syncing with GitHub  
+- **Branches & pull requests:** working safely on new features and collaborating  
+- **Issues:** tracking tasks, enhancements, and bugs  
+- **Markdown:** formatting files and using simple styles for documentation
+
+> This lab provided a clear introduction to GitHub workflows and basic collaboration practices.
